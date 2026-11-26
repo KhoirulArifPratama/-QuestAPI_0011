@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MyDataSiswa</string>
+    <string name="entry_siswa">Entry Siswa</string>
+    <string name="nama">Nama</string>
+    <string name="alamat">Alamat</string>
+    <string name="telpon">Telpon</string>
+    <string name="btn_submit">Simpan</string>
+    <string name="required_field">Wajib diisi</string>
+    <string name="back">Kembali</string>
+    <string name="loading">Memuat data…</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="belum_ada_data">Belum ada data siswa</string>
+</resources>
